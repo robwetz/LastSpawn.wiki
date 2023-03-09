@@ -1,7 +1,7 @@
 # How to allow phase, depending on quests status.
 
 ## add data to conditions table
-### insert variables into conditions table based off what you are tying to do
+> insert variables into conditions table based off what you are tying to do
 [documentation](https://trinitycore.atlassian.net/wiki/spaces/tc/pages/2130002/conditions)
 
 ```sql
