@@ -18,7 +18,8 @@ INSERT INTO `world`.`conditions`
 VALUES
 (26, 13845, 10424, 8, 54951, 1, 'Allow Phase 13619 if Quest 58208 is complete');
 ```
-### if you want to add additional conditions to the same group, use the elsegroup column
+### grouped conditions
+> if you want to add additional conditions to the same group, use the elsegroup column
 [documentation](https://trinitycore.atlassian.net/wiki/spaces/tc/pages/2130002/conditions)
 
 ```sql
