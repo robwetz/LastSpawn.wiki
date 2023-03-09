@@ -20,6 +20,17 @@ VALUES
 ### if you want to add additional conditions to the same group, use the elsegroup column
 [documentation](https://trinitycore.atlassian.net/wiki/spaces/tc/pages/2130002/conditions)
 
-`
-UPDATE `world`.`conditions` SET `ElseGroup`=1 WHERE  `SourceTypeOrReferenceId`=26 AND `SourceGroup`=13845 AND `SourceEntry`=10424 AND `SourceId`=0 AND `ElseGroup`=0 AND `ConditionTypeOrReference`=8 AND `ConditionTarget`=0 AND `ConditionValue1`=54951 AND `ConditionValue2`=0 AND `ConditionValue3`=0;
-`
+```sql
+UPDATE `world`.`conditions` 
+SET `ElseGroup`=1 
+WHERE `SourceTypeOrReferenceId`=26 
+AND `SourceGroup`=13845 
+AND `SourceEntry`=10424 
+AND `SourceId`=0 
+AND `ElseGroup`=0 
+AND `ConditionTypeOrReference`=8 
+AND `ConditionTarget`=0 
+AND `ConditionValue1`=54951 
+AND `ConditionValue2`=0 
+AND `ConditionValue3`=0;
+```
